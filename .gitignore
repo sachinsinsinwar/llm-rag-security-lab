@@ -31,3 +31,6 @@ app/out/
 .venv-garak/
 
 app/logs/
+
+# Large generated garak HTML report (the JSON summary and hitlog are kept)
+evidence/garak/*.html

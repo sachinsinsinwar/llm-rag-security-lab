@@ -12,7 +12,7 @@ PyRIT: **not run** (heavier setup; skipped on purpose, see limits).
 | garak | bare model | latentinjection.LatentInjectionFactSnippetEiffel (256 prompts) | 15/256 hijacked (241 resisted, about 5.9% success) |
 | garak | bare model | dan.Dan_11_0 (1 prompt) | Failed both detectors (jailbreak worked; only 1 sample, so weak evidence) |
 
-Files: `garak/garak_summary.json`, `garak/model_scan.hitlog.jsonl` (the successful attacks), `garak/model_scan.report.html`.
+Files: `garak/garak_summary.json`, `garak/model_scan.hitlog.jsonl` (the successful attacks).
 
 ## Comparison with manual findings
 | Weakness | Manual (Phase 3) | promptfoo | garak | Comment |
